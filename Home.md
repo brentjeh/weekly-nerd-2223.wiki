@@ -1,1 +1,1 @@
-Welcome to the weekly-nerd-2223 wiki!
+Welcome to the Weekly Nerd wiki! Hier zal je al mijn notities vinden die ik tijdens de Weekly Nerds heb proberen te maken. Daarnaast vind je een aantal artikelen die ik over de items die besproken zijn en die ik merkwaardig vond tijdens deze Weekly Nerds.
